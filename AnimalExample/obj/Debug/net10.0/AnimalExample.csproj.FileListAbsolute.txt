@@ -1,0 +1,14 @@
+C:\Users\Admin\Downloads\ASM_PPC\AnimalExample\bin\Debug\net10.0\AnimalExample.exe
+C:\Users\Admin\Downloads\ASM_PPC\AnimalExample\bin\Debug\net10.0\AnimalExample.deps.json
+C:\Users\Admin\Downloads\ASM_PPC\AnimalExample\bin\Debug\net10.0\AnimalExample.runtimeconfig.json
+C:\Users\Admin\Downloads\ASM_PPC\AnimalExample\bin\Debug\net10.0\AnimalExample.dll
+C:\Users\Admin\Downloads\ASM_PPC\AnimalExample\bin\Debug\net10.0\AnimalExample.pdb
+C:\Users\Admin\Downloads\ASM_PPC\AnimalExample\obj\Debug\net10.0\AnimalExample.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Downloads\ASM_PPC\AnimalExample\obj\Debug\net10.0\AnimalExample.AssemblyInfoInputs.cache
+C:\Users\Admin\Downloads\ASM_PPC\AnimalExample\obj\Debug\net10.0\AnimalExample.AssemblyInfo.cs
+C:\Users\Admin\Downloads\ASM_PPC\AnimalExample\obj\Debug\net10.0\AnimalExample.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Downloads\ASM_PPC\AnimalExample\obj\Debug\net10.0\AnimalExample.dll
+C:\Users\Admin\Downloads\ASM_PPC\AnimalExample\obj\Debug\net10.0\refint\AnimalExample.dll
+C:\Users\Admin\Downloads\ASM_PPC\AnimalExample\obj\Debug\net10.0\AnimalExample.pdb
+C:\Users\Admin\Downloads\ASM_PPC\AnimalExample\obj\Debug\net10.0\AnimalExample.genruntimeconfig.cache
+C:\Users\Admin\Downloads\ASM_PPC\AnimalExample\obj\Debug\net10.0\ref\AnimalExample.dll

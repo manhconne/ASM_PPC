@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="AnimalExample/AnimalExample.csproj" />
+  <Project Path="GeometryExample/GeometryExample.csproj" />
+</Solution>
